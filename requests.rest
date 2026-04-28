@@ -1,0 +1,28 @@
+GET http://localhost:3000/protected
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoidmlydSIsImlhdCI6MTc3NzQxMTIxOSwiZXhwIjoxNzc3NDExMjQ5fQ.qiBynj5UN6yTPiFz_H7XfWrTZXx36ZMr9qUEGrCIRao
+
+
+###
+DELETE http://localhost:3000/logout
+Content-Type: application/json
+
+{
+    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoidmlydSIsImlhdCI6MTc3NzQxMTQwMH0.9VEGC5fj4mKDp4YgagttHZYlArb9jBzy2bICOipbAfI"
+}
+
+###
+POST http://localhost:3000/token 
+Content-Type: application/json
+
+{
+    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoidmlydSIsImlhdCI6MTc3NzQxMTQwMH0.9VEGC5fj4mKDp4YgagttHZYlArb9jBzy2bICOipbAfI"
+}
+
+###
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "username":"viru",
+    "password":"virus"
+}
